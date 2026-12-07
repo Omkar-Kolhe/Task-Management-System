@@ -1,4 +1,4 @@
-# Diary
+# Task Management System
 Daily Diary is a full-stack diary application to capture personal musings. It features a sleek, glassmorphic UI built with React, Vite, and Tailwind CSS. The backend is powered by Java Spring Boot and a MySQL database for secure data persistence. Includes complete CRUD capabilities for seamless journal management.
 Your project structure is looking excellent! You have a clean separation of concerns on both the Java Spring Boot backend and the React Vite frontend.
 
